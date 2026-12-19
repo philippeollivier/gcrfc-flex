@@ -1009,8 +1009,8 @@
 {"date": "2026-12-19", "name": "Phil", "flex": {"tier": "diamond", "division": 2, "lp": 18, "wins": 41, "losses": 37}, "solo": {"tier": "master", "division": null, "lp": 680, "wins": 203, "losses": 184}}
 {"date": "2026-12-19", "name": "Adriene", "flex": {"tier": "diamond", "division": 4, "lp": 64, "wins": 34, "losses": 33}, "solo": {"tier": "diamond", "division": 4, "lp": 19, "wins": 90, "losses": 66}}
 {"date": "2026-12-19", "name": "Matthew", "flex": {"tier": "diamond", "division": 3, "lp": 12, "wins": 50, "losses": 37}, "solo": {"tier": "emerald", "division": 4, "lp": 12, "wins": 34, "losses": 24}}
-{"date": "2026-12-19", "name": "Manuel", "flex": {"tier": "emerald", "division": 3, "lp": 82, "wins": 67, "losses": 50}, "solo": {"tier": "platinum", "division": 2, "lp": 80, "wins": 93, "losses": 83}}
-{"date": "2026-12-19", "name": "Erica", "flex": {"tier": "platinum", "division": 2, "lp": 35, "wins": 84, "losses": 67}, "solo": {"tier": "platinum", "division": 4, "lp": 73, "wins": 178, "losses": 174}}
+{"date": "2026-12-19", "name": "Manuel", "flex": {"tier": "emerald", "division": 3, "lp": 82, "wins": 67, "losses": 50}, "solo": {"tier": "platinum", "division": 1, "lp": 17, "wins": 95, "losses": 83}}
+{"date": "2026-12-19", "name": "Erica", "flex": {"tier": "platinum", "division": 2, "lp": 35, "wins": 84, "losses": 67}, "solo": {"tier": "platinum", "division": 3, "lp": 11, "wins": 180, "losses": 175}}
 {"date": "2026-12-19", "name": "David", "flex": {"tier": "gold", "division": 1, "lp": 48, "wins": 82, "losses": 69}, "solo": {"tier": "platinum", "division": 4, "lp": 26, "wins": 131, "losses": 135}}
 {"date": "2026-12-19", "name": "Evan", "flex": {"tier": "emerald", "division": 1, "lp": 29, "wins": 77, "losses": 54}, "solo": {"tier": "emerald", "division": 4, "lp": 18, "wins": 199, "losses": 187}}
 {"date": "2026-12-19", "name": "Kevin", "flex": {"tier": "platinum", "division": 2, "lp": 81, "wins": 33, "losses": 28}, "solo": {"tier": "bronze", "division": 1, "lp": 10, "wins": 2, "losses": 3}}
